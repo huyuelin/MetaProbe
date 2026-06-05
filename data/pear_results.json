@@ -1,0 +1,92 @@
+{
+  "description": "Table 2: PEAR transformation audit results",
+  "transformations": [
+    {
+      "name": "Issue paraphrase",
+      "audit_rate": 0.40,
+      "validity": 0.981,
+      "naturalness": 0.968,
+      "kappa": 0.87
+    },
+    {
+      "name": "Semantic refactoring",
+      "audit_rate": 0.40,
+      "validity": 0.956,
+      "naturalness": 0.941,
+      "kappa": 0.83
+    },
+    {
+      "name": "Equivalent test rewrite",
+      "audit_rate": 0.40,
+      "validity": 0.948,
+      "naturalness": 0.933,
+      "kappa": 0.82
+    },
+    {
+      "name": "Distractor insertion",
+      "audit_rate": 0.40,
+      "validity": 0.967,
+      "naturalness": 0.929,
+      "kappa": 0.85
+    },
+    {
+      "name": "Guard relocation",
+      "audit_rate": 1.00,
+      "validity": 0.952,
+      "naturalness": 0.917,
+      "kappa": 0.81
+    },
+    {
+      "name": "API argument relocation",
+      "audit_rate": 1.00,
+      "validity": 0.941,
+      "naturalness": 0.904,
+      "kappa": 0.80
+    }
+  ],
+  "table4": {
+    "description": "Table 4: PEAR audit on patch categories",
+    "categories": [
+      {
+        "name": "Region-consistent pass",
+        "samples": 600,
+        "alt_accept": 0.947,
+        "pear_bad": 0.034,
+        "unclear": 0.019,
+        "kappa": 0.86
+      },
+      {
+        "name": "Region-mismatch pass",
+        "samples": 800,
+        "alt_accept": 0.206,
+        "pear_bad": 0.721,
+        "unclear": 0.073,
+        "kappa": 0.80
+      },
+      {
+        "name": "Causal stale candidate",
+        "samples": 600,
+        "alt_accept": 0.048,
+        "pear_bad": 0.915,
+        "unclear": 0.037,
+        "kappa": 0.84
+      },
+      {
+        "name": "Distractor edit",
+        "samples": 600,
+        "alt_accept": 0.031,
+        "pear_bad": 0.938,
+        "unclear": 0.031,
+        "kappa": 0.88
+      },
+      {
+        "name": "Generated-test conflict",
+        "samples": 400,
+        "alt_accept": 0.095,
+        "pear_bad": 0.820,
+        "unclear": 0.085,
+        "kappa": 0.79
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "caption": "Leave-one-out hardening ablation. Each component has a distinct diagnostic role rather than acting as an opaque benchmark-specific bundle.",
+  "columns": [
+    "Variant",
+    "Stability (%)",
+    "Sensitivity (%)",
+    "Distractor error (%)",
+    "Main loss vs full"
+  ],
+  "rows": [
+    {
+      "variant": "Full",
+      "stability": 69.5,
+      "sensitivity": 43.0,
+      "distractor": 6.0,
+      "main_loss": "none"
+    },
+    {
+      "variant": "Full minus coverage retrieval",
+      "stability": 67.5,
+      "sensitivity": 41.4,
+      "distractor": 6.9,
+      "main_loss": "stability"
+    },
+    {
+      "variant": "Full minus distractor filter",
+      "stability": 69.7,
+      "sensitivity": 43.2,
+      "distractor": 8.8,
+      "main_loss": "distractor"
+    },
+    {
+      "variant": "Full minus causal self-check",
+      "stability": 67.9,
+      "sensitivity": 38.2,
+      "distractor": 6.9,
+      "main_loss": "sensitivity"
+    },
+    {
+      "variant": "Full minus generated-test feedback",
+      "stability": 68.4,
+      "sensitivity": 39.6,
+      "distractor": 8.3,
+      "main_loss": "sensitivity"
+    },
+    {
+      "variant": "Full minus stale-patch detector",
+      "stability": 68.5,
+      "sensitivity": 39.7,
+      "distractor": 7.2,
+      "main_loss": "sensitivity"
+    }
+  ]
+}

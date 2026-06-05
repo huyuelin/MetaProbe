@@ -1,0 +1,156 @@
+{
+  "description": "Table 5: Invariant Stability results",
+  "table5": {
+    "agents": [
+      {
+        "name": "Simple RAG",
+        "original_pass": 13.4,
+        "original_pass_ci": [11.0, 15.9],
+        "stab_sem": 48.6,
+        "stab_sem_ci": [45.0, 52.2],
+        "rank_group": "E"
+      },
+      {
+        "name": "SWE-agent",
+        "original_pass": 18.7,
+        "original_pass_ci": [15.8, 21.6],
+        "stab_sem": 55.3,
+        "stab_sem_ci": [51.9, 58.7],
+        "rank_group": "D"
+      },
+      {
+        "name": "Aider",
+        "original_pass": 21.3,
+        "original_pass_ci": [18.3, 24.4],
+        "stab_sem": 57.6,
+        "stab_sem_ci": [54.1, 61.0],
+        "rank_group": "D"
+      },
+      {
+        "name": "OpenHands",
+        "original_pass": 27.0,
+        "original_pass_ci": [23.8, 30.3],
+        "stab_sem": 61.9,
+        "stab_sem_ci": [58.6, 65.1],
+        "rank_group": "C"
+      },
+      {
+        "name": "AutoCodeRover",
+        "original_pass": 31.4,
+        "original_pass_ci": [28.0, 34.8],
+        "stab_sem": 64.2,
+        "stab_sem_ci": [61.0, 67.4],
+        "rank_group": "C"
+      },
+      {
+        "name": "Agentless",
+        "original_pass": 35.8,
+        "original_pass_ci": [32.2, 39.4],
+        "stab_sem": 67.3,
+        "stab_sem_ci": [64.0, 70.4],
+        "rank_group": "B"
+      },
+      {
+        "name": "Commercial-G",
+        "original_pass": 48.6,
+        "original_pass_ci": [44.7, 52.5],
+        "stab_sem": 72.5,
+        "stab_sem_ci": [69.5, 75.5],
+        "rank_group": "A"
+      },
+      {
+        "name": "Commercial-C",
+        "original_pass": 54.0,
+        "original_pass_ci": [50.0, 57.9],
+        "stab_sem": 74.0,
+        "stab_sem_ci": [71.1, 76.8],
+        "rank_group": "A"
+      }
+    ]
+  },
+  "table6": {
+    "description": "Table 6: Causal Sensitivity results",
+    "agents": [
+      {
+        "name": "Simple RAG",
+        "causal_pass": 28.1,
+        "causal_pass_ci": [24.5, 31.8],
+        "sens_sem": 20.5,
+        "sens_sem_ci": [17.4, 23.8],
+        "stale_rate": 29.6,
+        "stale_rate_ci": [26.3, 33.0],
+        "rank_group": "E"
+      },
+      {
+        "name": "SWE-agent",
+        "causal_pass": 33.8,
+        "causal_pass_ci": [30.0, 37.7],
+        "sens_sem": 25.4,
+        "sens_sem_ci": [22.0, 28.9],
+        "stale_rate": 26.9,
+        "stale_rate_ci": [23.8, 30.2],
+        "rank_group": "D"
+      },
+      {
+        "name": "Aider",
+        "causal_pass": 36.2,
+        "causal_pass_ci": [32.4, 40.1],
+        "sens_sem": 27.6,
+        "sens_sem_ci": [24.2, 31.2],
+        "stale_rate": 25.2,
+        "stale_rate_ci": [22.3, 28.3],
+        "rank_group": "D"
+      },
+      {
+        "name": "OpenHands",
+        "causal_pass": 40.1,
+        "causal_pass_ci": [36.1, 44.2],
+        "sens_sem": 33.1,
+        "sens_sem_ci": [29.5, 36.8],
+        "stale_rate": 21.8,
+        "stale_rate_ci": [19.1, 24.8],
+        "rank_group": "C"
+      },
+      {
+        "name": "AutoCodeRover",
+        "causal_pass": 42.9,
+        "causal_pass_ci": [38.8, 47.0],
+        "sens_sem": 35.0,
+        "sens_sem_ci": [31.3, 38.8],
+        "stale_rate": 20.7,
+        "stale_rate_ci": [18.0, 23.6],
+        "rank_group": "C"
+      },
+      {
+        "name": "Agentless",
+        "causal_pass": 46.2,
+        "causal_pass_ci": [42.0, 50.5],
+        "sens_sem": 37.4,
+        "sens_sem_ci": [33.6, 41.2],
+        "stale_rate": 18.1,
+        "stale_rate_ci": [15.6, 20.9],
+        "rank_group": "B"
+      },
+      {
+        "name": "Commercial-G",
+        "causal_pass": 53.1,
+        "causal_pass_ci": [48.8, 57.4],
+        "sens_sem": 44.6,
+        "sens_sem_ci": [40.6, 48.7],
+        "stale_rate": 14.4,
+        "stale_rate_ci": [12.1, 17.0],
+        "rank_group": "A"
+      },
+      {
+        "name": "Commercial-C",
+        "causal_pass": 55.5,
+        "causal_pass_ci": [51.3, 59.7],
+        "sens_sem": 46.8,
+        "sens_sem_ci": [42.8, 50.8],
+        "stale_rate": 12.8,
+        "stale_rate_ci": [10.7, 15.2],
+        "rank_group": "A"
+      }
+    ]
+  }
+}

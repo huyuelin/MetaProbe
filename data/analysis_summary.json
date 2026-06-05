@@ -1,0 +1,16 @@
+{
+  "stability": {
+    "SWE-agent": 0.0,
+    "Aider": 0.0,
+    "OpenHands": 0.0,
+    "AutoCodeRover": 0.0,
+    "Agentless": 0.0
+  },
+  "sensitivity": {
+    "SWE-agent": 0.0,
+    "Aider": 0.0,
+    "OpenHands": 0.0,
+    "AutoCodeRover": 0.0,
+    "Agentless": 0.0
+  }
+}

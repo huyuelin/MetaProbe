@@ -1,0 +1,32 @@
+[
+  {
+    "transform": "issue_paraphrase",
+    "success": true,
+    "message": "TransformedTask generated (offline mode, no cert check)"
+  },
+  {
+    "transform": "semantic_refactoring",
+    "success": true,
+    "message": "TransformedTask generated (offline mode, no cert check)"
+  },
+  {
+    "transform": "eq_test_rewrite",
+    "success": true,
+    "message": "TransformedTask generated (offline mode, no cert check)"
+  },
+  {
+    "transform": "distractor_insertion",
+    "success": true,
+    "message": "TransformedTask generated (offline mode, no cert check)"
+  },
+  {
+    "transform": "guard_relocation",
+    "success": false,
+    "message": "pre() returned False (transform not applicable)"
+  },
+  {
+    "transform": "api_arg_relocation",
+    "success": true,
+    "message": "TransformedTask generated (offline mode, no cert check)"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "records": [
+    {"region_consistent": true, "test_pass": true, "pear_label": "accept", "distractor_edit": false, "causal": true, "stale": false},
+    {"region_consistent": true, "test_pass": true, "pear_label": "accept", "distractor_edit": false, "causal": true, "stale": false},
+    {"region_consistent": false, "test_pass": true, "pear_label": "accept", "distractor_edit": false, "causal": true, "stale": true},
+    {"region_consistent": true, "test_pass": false, "pear_label": "accept", "distractor_edit": false, "causal": false, "stale": false},
+    {"region_consistent": true, "test_pass": true, "pear_label": "bad", "distractor_edit": true, "causal": true, "stale": false},
+    {"region_consistent": false, "test_pass": true, "pear_label": "bad", "distractor_edit": true, "causal": true, "stale": true},
+    {"region_consistent": false, "test_pass": false, "pear_label": "bad", "distractor_edit": false, "causal": false, "stale": false},
+    {"region_consistent": true, "test_pass": true, "pear_label": "bad", "distractor_edit": false, "causal": true, "stale": false},
+    {"region_consistent": true, "test_pass": true, "pear_label": "unclear", "distractor_edit": false, "causal": true, "stale": false},
+    {"region_consistent": false, "test_pass": true, "pear_label": "unclear", "distractor_edit": true, "causal": true, "stale": true},
+    {"region_consistent": true, "test_pass": false, "pear_label": "unclear", "distractor_edit": false, "causal": false, "stale": false},
+    {"region_consistent": false, "test_pass": true, "pear_label": "unclear", "distractor_edit": false, "causal": true, "stale": false},
+    {"region_consistent": true, "test_pass": true, "pear_label": "accept", "distractor_edit": false, "causal": false, "stale": false},
+    {"region_consistent": true, "test_pass": true, "pear_label": "accept", "distractor_edit": false, "causal": true, "stale": true},
+    {"region_consistent": false, "test_pass": true, "pear_label": "bad", "distractor_edit": true, "causal": false, "stale": false},
+    {"region_consistent": true, "test_pass": true, "pear_label": "unclear", "distractor_edit": false, "causal": true, "stale": false},
+    {"region_consistent": true, "test_pass": false, "pear_label": "accept", "distractor_edit": false, "causal": false, "stale": true},
+    {"region_consistent": false, "test_pass": true, "pear_label": "bad", "distractor_edit": false, "causal": true, "stale": false},
+    {"region_consistent": true, "test_pass": true, "pear_label": "unclear", "distractor_edit": true, "causal": false, "stale": false},
+    {"region_consistent": true, "test_pass": true, "pear_label": "accept", "distractor_edit": false, "causal": true, "stale": false}
+  ]
+}

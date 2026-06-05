@@ -1,0 +1,40 @@
+{
+  "caption": "Checker and Lean utility. Lean is not a semantic verifier for Python or Java; it hardens the small trusted analyzer and certificate obligations.",
+  "columns": [
+    "Checker layer",
+    "Issues caught",
+    "Example"
+  ],
+  "rows": [
+    {
+      "layer": "JSON schema validation",
+      "caught": 5,
+      "example": "missing generated-test visibility flag"
+    },
+    {
+      "layer": "Hash/replay checker",
+      "caught": 5,
+      "example": "stale coverage trace from old commit"
+    },
+    {
+      "layer": "MRSpec obligation checker",
+      "caught": 5,
+      "example": "missing old-patch-negative evidence"
+    },
+    {
+      "layer": "Metric analyzer tests",
+      "caught": 5,
+      "example": "stale denominator mismatch"
+    },
+    {
+      "layer": "Lean trace obligations",
+      "caught": 5,
+      "example": "certificate-level monotonicity violation"
+    },
+    {
+      "layer": "Reproducibility CI",
+      "caught": 5,
+      "example": "nondeterministic test ordering"
+    }
+  ]
+}

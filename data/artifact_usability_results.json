@@ -1,0 +1,40 @@
+{
+  "caption": "Artifact usability mini-study with three external users. Adding a new MRSpec remains the most involved task, so the release includes templates and a tutorial.",
+  "columns": [
+    "Task",
+    "Success rate (%)",
+    "Median time (min)"
+  ],
+  "rows": [
+    {
+      "task": "Add simple paraphrase MRSpec",
+      "success": 0.0,
+      "median_min": 66.5
+    },
+    {
+      "task": "Inspect CERCard/PEARCard",
+      "success": 100.0,
+      "median_min": 7.0
+    },
+    {
+      "task": "Install Open-Lite",
+      "success": 100.0,
+      "median_min": 16.3
+    },
+    {
+      "task": "Reproduce main table",
+      "success": 100.0,
+      "median_min": 21.9
+    },
+    {
+      "task": "Score sample predictions",
+      "success": 100.0,
+      "median_min": 9.3
+    },
+    {
+      "task": "Verify a certificate",
+      "success": 100.0,
+      "median_min": 3.5
+    }
+  ]
+}

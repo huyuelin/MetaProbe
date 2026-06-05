@@ -1,0 +1,24 @@
+{
+  "records": [
+    {"protocol": "hidden", "semok": true, "stale": false, "distractor_error": false, "causal": true},
+    {"protocol": "hidden", "semok": true, "stale": false, "distractor_error": false, "causal": true},
+    {"protocol": "hidden", "semok": false, "stale": true, "distractor_error": true, "causal": false},
+    {"protocol": "hidden", "semok": true, "stale": false, "distractor_error": false, "causal": true},
+    {"protocol": "visible", "semok": true, "stale": false, "distractor_error": false, "causal": true},
+    {"protocol": "visible", "semok": true, "stale": false, "distractor_error": false, "causal": false},
+    {"protocol": "visible", "semok": true, "stale": true, "distractor_error": false, "causal": true},
+    {"protocol": "visible", "semok": false, "stale": false, "distractor_error": true, "causal": true},
+    {"protocol": "none", "semok": true, "stale": true, "distractor_error": false, "causal": true},
+    {"protocol": "none", "semok": true, "stale": false, "distractor_error": true, "causal": false},
+    {"protocol": "none", "semok": false, "stale": true, "distractor_error": true, "causal": true},
+    {"protocol": "none", "semok": true, "stale": true, "distractor_error": false, "causal": true},
+    {"protocol": "posthoc_pear", "semok": true, "stale": false, "distractor_error": false, "causal": true},
+    {"protocol": "posthoc_pear", "semok": true, "stale": true, "distractor_error": false, "causal": false},
+    {"protocol": "posthoc_pear", "semok": false, "stale": false, "distractor_error": true, "causal": true},
+    {"protocol": "posthoc_pear", "semok": true, "stale": false, "distractor_error": false, "causal": true},
+    {"protocol": "hidden", "semok": false, "stale": true, "distractor_error": false, "causal": false},
+    {"protocol": "visible", "semok": true, "stale": false, "distractor_error": false, "causal": true},
+    {"protocol": "none", "semok": true, "stale": false, "distractor_error": false, "causal": true},
+    {"protocol": "posthoc_pear", "semok": true, "stale": false, "distractor_error": false, "causal": false}
+  ]
+}

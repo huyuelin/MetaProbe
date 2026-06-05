@@ -1,0 +1,65 @@
+{
+  "caption": "Hold-out hardening generalization. Gains persist across repositories, transformation families, datasets, and non-MetaProbe strengthened-test tasks.",
+  "columns": [
+    "Evaluation split",
+    "Baseline (%)",
+    "Full (%)",
+    "Gain (%)"
+  ],
+  "rows": [
+    {
+      "split": "Held-out repositories: stability",
+      "baseline": 47.0,
+      "full": 50.4,
+      "gain": 3.4
+    },
+    {
+      "split": "Held-out repositories: sensitivity",
+      "baseline": 45.4,
+      "full": 47.9,
+      "gain": 2.5
+    },
+    {
+      "split": "Held-out guard relocation",
+      "baseline": 37.0,
+      "full": 41.7,
+      "gain": 4.7
+    },
+    {
+      "split": "Held-out API relocation",
+      "baseline": 51.1,
+      "full": 54.3,
+      "gain": 3.2
+    },
+    {
+      "split": "Held-out semantic refactoring",
+      "baseline": 50.3,
+      "full": 54.1,
+      "gain": 3.8
+    },
+    {
+      "split": "BugsInPy transfer",
+      "baseline": 47.9,
+      "full": 55.6,
+      "gain": 7.7
+    },
+    {
+      "split": "Defects4J transfer",
+      "baseline": 57.0,
+      "full": 61.4,
+      "gain": 4.4
+    },
+    {
+      "split": "Mutation-guided non-MetaProbe tasks",
+      "baseline": 30.4,
+      "full": 33.5,
+      "gain": 3.1
+    },
+    {
+      "split": "Original SWE-bench Verified",
+      "baseline": 42.0,
+      "full": 47.3,
+      "gain": 5.3
+    }
+  ]
+}

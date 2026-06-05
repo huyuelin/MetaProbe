@@ -1,0 +1,54 @@
+{
+  "description": "Table 9: Ablation study of MetaProbe hardening components",
+  "variants": {
+    "Baseline": {
+      "original_pass": 27.0,
+      "stability": 61.9,
+      "sensitivity": 33.1,
+      "distractor_error": 12.3,
+      "cost": 1.00
+    },
+    "Coverage retrieval only": {
+      "original_pass": 27.3,
+      "stability": 65.0,
+      "sensitivity": 36.4,
+      "distractor_error": 10.9,
+      "cost": 1.09
+    },
+    "Distractor filter only": {
+      "original_pass": 27.1,
+      "stability": 63.4,
+      "sensitivity": 34.2,
+      "distractor_error": 8.1,
+      "cost": 1.07
+    },
+    "Causal self-check only": {
+      "original_pass": 27.2,
+      "stability": 64.1,
+      "sensitivity": 38.8,
+      "distractor_error": 10.6,
+      "cost": 1.14
+    },
+    "Generated-test feedback only": {
+      "original_pass": 27.5,
+      "stability": 65.2,
+      "sensitivity": 39.6,
+      "distractor_error": 10.1,
+      "cost": 1.21
+    },
+    "Stale-patch detector only": {
+      "original_pass": 27.1,
+      "stability": 63.6,
+      "sensitivity": 38.1,
+      "distractor_error": 11.4,
+      "cost": 1.10
+    },
+    "Full": {
+      "original_pass": 27.6,
+      "stability": 70.4,
+      "sensitivity": 43.8,
+      "distractor_error": 5.9,
+      "cost": 1.37
+    }
+  }
+}

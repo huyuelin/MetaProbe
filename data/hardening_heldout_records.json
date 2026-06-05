@@ -1,0 +1,31 @@
+{
+  "records": [
+    {"split": "held-out_repos_stability", "baseline": 60.8, "full": 68.7},
+    {"split": "held-out_repos_stability", "baseline": 61.2, "full": 69.1},
+    {"split": "held-out_repos_stability", "baseline": 60.5, "full": 68.3},
+    {"split": "held-out_repos_sensitivity", "baseline": 32.5, "full": 41.9},
+    {"split": "held-out_repos_sensitivity", "baseline": 32.1, "full": 41.5},
+    {"split": "held-out_repos_sensitivity", "baseline": 32.8, "full": 42.3},
+    {"split": "held-out_guard", "baseline": 34.6, "full": 41.5},
+    {"split": "held-out_guard", "baseline": 34.2, "full": 41.1},
+    {"split": "held-out_guard", "baseline": 35.0, "full": 41.9},
+    {"split": "held-out_api", "baseline": 28.2, "full": 36.0},
+    {"split": "held-out_api", "baseline": 27.8, "full": 35.6},
+    {"split": "held-out_api", "baseline": 28.6, "full": 36.4},
+    {"split": "held-out_refactor", "baseline": 57.1, "full": 66.2},
+    {"split": "held-out_refactor", "baseline": 56.7, "full": 65.8},
+    {"split": "held-out_refactor", "baseline": 57.5, "full": 66.6},
+    {"split": "bugsinpy_transfer", "baseline": 58.4, "full": 65.1},
+    {"split": "bugsinpy_transfer", "baseline": 58.0, "full": 64.7},
+    {"split": "bugsinpy_transfer", "baseline": 58.8, "full": 65.5},
+    {"split": "defects4j_transfer", "baseline": 55.9, "full": 62.0},
+    {"split": "defects4j_transfer", "baseline": 55.5, "full": 61.6},
+    {"split": "defects4j_transfer", "baseline": 56.3, "full": 62.4},
+    {"split": "mutation_non_metaprobe", "baseline": 41.2, "full": 45.8},
+    {"split": "mutation_non_metaprobe", "baseline": 40.8, "full": 45.4},
+    {"split": "mutation_non_metaprobe", "baseline": 41.6, "full": 46.2},
+    {"split": "original_swebench", "baseline": 27.0, "full": 27.6},
+    {"split": "original_swebench", "baseline": 26.6, "full": 27.2},
+    {"split": "original_swebench", "baseline": 27.4, "full": 28.0}
+  ]
+}

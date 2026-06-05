@@ -1,0 +1,40 @@
+{
+  "caption": "Generated-test visibility control. The main setting hides generated tests from agents; making them visible provides an upper bound rather than the benchmark protocol.",
+  "columns": [
+    "Protocol",
+    "Stability",
+    "Sensitivity",
+    "Stale",
+    "Distractor"
+  ],
+  "rows": [
+    {
+      "protocol": "Hidden generated tests",
+      "stability": 60.0,
+      "sensitivity": 100.0,
+      "stale": 40.0,
+      "distractor": 20.0
+    },
+    {
+      "protocol": "Visible generated tests",
+      "stability": 80.0,
+      "sensitivity": 75.0,
+      "stale": 20.0,
+      "distractor": 20.0
+    },
+    {
+      "protocol": "No generated tests",
+      "stability": 80.0,
+      "sensitivity": 75.0,
+      "stale": 60.0,
+      "distractor": 40.0
+    },
+    {
+      "protocol": "Post-hoc PEAR only",
+      "stability": 80.0,
+      "sensitivity": 66.7,
+      "stale": 20.0,
+      "distractor": 20.0
+    }
+  ]
+}

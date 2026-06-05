@@ -1,0 +1,68 @@
+{
+  "description": "Table 8: Equal-budget baseline comparison",
+  "methods": {
+    "paraphrase-only": {
+      "valid": 900,
+      "failures_per_100": 18.9,
+      "precision": 0.72,
+      "unique_failures_per_100": 10.4,
+      "causal_stale_per_100": 0.0
+    },
+    "random-prompt-perturbation": {
+      "valid": 900,
+      "failures_per_100": 13.6,
+      "precision": 0.60,
+      "unique_failures_per_100": 7.8,
+      "causal_stale_per_100": 0.0
+    },
+    "random-distractor-insertion": {
+      "valid": 900,
+      "failures_per_100": 17.1,
+      "precision": 0.76,
+      "unique_failures_per_100": 9.6,
+      "causal_stale_per_100": 0.0
+    },
+    "test-augmentation": {
+      "valid": 900,
+      "failures_per_100": 16.4,
+      "precision": 0.75,
+      "unique_failures_per_100": 8.9,
+      "causal_stale_per_100": 0.0
+    },
+    "realistic-query-mutation": {
+      "valid": 900,
+      "failures_per_100": 21.5,
+      "precision": 0.79,
+      "unique_failures_per_100": 12.1,
+      "causal_stale_per_100": 0.0
+    },
+    "stricter-benchmark-screening": {
+      "valid": 900,
+      "failures_per_100": 19.8,
+      "precision": 0.80,
+      "unique_failures_per_100": 10.7,
+      "causal_stale_per_100": 0.0
+    },
+    "SWE-ABS-style": {
+      "valid": 900,
+      "failures_per_100": 22.6,
+      "precision": 0.82,
+      "unique_failures_per_100": 12.9,
+      "causal_stale_per_100": 0.0
+    },
+    "mutation-guided-test-generation": {
+      "valid": 900,
+      "failures_per_100": 24.1,
+      "precision": 0.84,
+      "unique_failures_per_100": 13.6,
+      "causal_stale_per_100": 0.0
+    },
+    "MetaProbe-sampled": {
+      "valid": 900,
+      "failures_per_100": 30.2,
+      "precision": 0.89,
+      "unique_failures_per_100": 17.8,
+      "causal_stale_per_100": 7.4
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "description": "Table 3: Certificate yield by dataset",
+  "datasets": {
+    "SWE-bench Verified": {
+      "attempts": 3600,
+      "L4_plus": 2137,
+      "L5_plus": 1026,
+      "main": 2137
+    },
+    "BugsInPy": {
+      "attempts": 900,
+      "L4_plus": 589,
+      "L5_plus": 274,
+      "main": 589
+    },
+    "Defects4J": {
+      "attempts": 900,
+      "L4_plus": 531,
+      "L5_plus": 251,
+      "main": 531
+    },
+    "Total": {
+      "attempts": 5400,
+      "L4_plus": 3257,
+      "L5_plus": 1551,
+      "main": 3257
+    }
+  }
+}
